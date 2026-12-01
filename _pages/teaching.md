@@ -20,9 +20,17 @@ nav_order: 4
 
 <h2>Supervised theses</h2>
 
+Rosario	Gallo
+Samuele	Malfatto
+Vincenzo	...
+- _WiP_, Rosario Gallo, Master's degree in Scienze Strategiche e Militari, University of Turin, Italy.
+- _WiP_, Samuele Malfatto, Master's degree in Scienze Strategiche e Militari, University of Turin, Italy.
+- _WiP_, Vincenzo ..., Master's degree in Scienze Strategiche e Militari, University of Turin, Italy.
 - _WiP_, Emanuele Maragno, Bachelor's degree in Computer Science, Co-supervisorship with Prof. Marco Aldinucci, University of Turin, Italy.
 - _WiP_, Mattia Gagliardi, Master's degree in Computer Science, Co-supervisorship with Prof. Roberto Esposito, University of Turin, Italy.
 - _WiP_, Antonio Franzone, Master's degree in Computer Science, Co-supervisorship with Prof. Roberto Esposito, University of Turin, Italy.
+- _WiP_, Yonas Giorgio Badrezzamane, Bachelor's degree in Computer Science, Co-supervisorship with Prof. Marco Aldinucci, University of Turin, Italy.
+- _Valutazione della complessità chirurgica pre-operatoria di terzi molari inferiori attraverso l’ausilio dell’intelligenza artificiale: uno studio pilota_, Rachele Rosato, tesi di Sspecializzazione, Scuola di Specializzazione in Chirurgia Orale, supervisor: Prof. Francesco Pera, co-supervisor: Dr. Maurizio Giordan, Tutors: Dr. Gaetano Turatti, and Dr. Leonardo D'Alessandro, University of Turin, Italy. In this thesis, I collaborated with the student to develop a machine learning model for predicting the surgical complexity of lower third molars based on pre-operative data. The model was trained and validated using a dataset of clinical cases, and its performance was evaluated against expert assessments.
 - _La gestione strategica dei dati progettuali fra performance e protezione della privacy. Il Federated Learning per la mobilità autonoma: il caso ToMove di Città di Torino_, Alberto Grassi, Bachelor's degree in Computer Science, Co-supervisorship with Prof. Lea Iaia, University of Turin, Italy.
 - _Classificazione rapida e accurata di immagini mediante kernel convoluzionali casuali e modelli lineari_, Loris Signoretti, Master's degree in Computer Science, Co-supervisorship with Prof. Marco Aldinucci, University of Turin, Italy.
 - _2D ROCKET kernels per la classificazione di immagini_, Master's degree in Computer Science, Luca Grandi, Co-supervisorship with Prof. Roberto Esposito, University of Turin, Italy.
