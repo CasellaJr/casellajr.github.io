@@ -20,9 +20,6 @@ nav_order: 4
 
 <h2>Supervised theses</h2>
 
-Rosario	Gallo
-Samuele	Malfatto
-Vincenzo	...
 - _WiP_, Rosario Gallo, Master's degree in Scienze Strategiche e Militari, University of Turin, Italy.
 - _WiP_, Samuele Malfatto, Master's degree in Scienze Strategiche e Militari, University of Turin, Italy.
 - _WiP_, Vincenzo ..., Master's degree in Scienze Strategiche e Militari, University of Turin, Italy.
